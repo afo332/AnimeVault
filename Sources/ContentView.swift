@@ -94,7 +94,11 @@ struct ContentView: View {
                         Image(systemName: "plus.circle.fill")
                             .font(.title2)
                             .foregroundStyle(
-                                LinearGradient(colors: [Color(hex: "A855F7"), Color(hex: "EC4899")], startPoint: .topLeading, endPoint: .bottomTrailing)
+                                LinearGradient(
+                                    colors: [Color(hex: "A855F7"), Color(hex: "EC4899")],
+                                    startPoint: .topLeading,
+                                    endPoint: .bottomTrailing
+                                )
                             )
                     }
                 }
@@ -249,10 +253,3 @@ struct FilterChip: View {
 }
 
 struct AnimeCardView: View {
-    let anime: AnimeItem
-    
-    var body: some View {
-        HStack(spacing: 14) {
-            RoundedRectangle(cornerRadius: 14)
-                .fill(
-                    LinearGradient(
